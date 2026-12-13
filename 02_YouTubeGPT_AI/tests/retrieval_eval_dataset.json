@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "description": "Retrieval evaluation dataset for YouTubeGPT AI based on real ChromaDB chunks.",
+    "evaluated_videos": ["_ZvnD73m40o", "rtETLWJMgMU"],
+    "skipped_videos": {
+      "testvideo01": "Synthetic/fake test data (3 chunks)",
+      "DemoVideo01": "Synthetic/fake demo data (4 chunks)",
+      "tA-a1P9whqQ": "Too little content (only 1 chunk)"
+    }
+  },
+  "questions": [
+    {
+      "id": "zv_01",
+      "video_id": "_ZvnD73m40o",
+      "category": "clearly_relevant",
+      "question": "What is prompt engineering according to the tutorial?",
+      "expected_chunk_ids": ["_ZvnD73m40o_1", "_ZvnD73m40o_2"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_02",
+      "video_id": "_ZvnD73m40o",
+      "category": "specific_detail",
+      "question": "How much can some companies pay per year for prompt engineers according to Bloomberg?",
+      "expected_chunk_ids": ["_ZvnD73m40o_0"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_03",
+      "video_id": "_ZvnD73m40o",
+      "category": "specific_detail",
+      "question": "Who created Eliza at MIT and what did it mimic?",
+      "expected_chunk_ids": ["_ZvnD73m40o_12"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_04",
+      "video_id": "_ZvnD73m40o",
+      "category": "timestamp",
+      "question": "When in the video does the instructor explain AI hallucinations and Google's Deep Dream?",
+      "expected_chunk_ids": ["_ZvnD73m40o_38"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_05",
+      "video_id": "_ZvnD73m40o",
+      "category": "timestamp",
+      "question": "At what point does the course cover vectors and text embeddings?",
+      "expected_chunk_ids": ["_ZvnD73m40o_39", "_ZvnD73m40o_40"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_06",
+      "video_id": "_ZvnD73m40o",
+      "category": "followup_rewritten",
+      "question": "In the JavaScript array of objects example, what did GPT-4 return besides the code?",
+      "expected_chunk_ids": ["_ZvnD73m40o_26", "_ZvnD73m40o_27"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_07",
+      "video_id": "_ZvnD73m40o",
+      "category": "followup_rewritten",
+      "question": "What example data did Ania give ChatGPT to demonstrate few-shot prompting for Dubai restaurants?",
+      "expected_chunk_ids": ["_ZvnD73m40o_36", "_ZvnD73m40o_37"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_08",
+      "video_id": "_ZvnD73m40o",
+      "category": "partially_relevant",
+      "question": "How does LoRA fine-tuning reduce VRAM usage when training open-source LLMs?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "zv_09",
+      "video_id": "_ZvnD73m40o",
+      "category": "irrelevant",
+      "question": "What is the best recipe for homemade sourdough bread?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "sp_01",
+      "video_id": "rtETLWJMgMU",
+      "category": "clearly_relevant",
+      "question": "What did Damage Control develop for Jean?",
+      "expected_chunk_ids": ["rtETLWJMgMU_0"],
+      "should_retrieve": true
+    },
+    {
+      "id": "sp_02",
+      "video_id": "rtETLWJMgMU",
+      "category": "specific_detail",
+      "question": "How wide is the area around the island that Jean got ahold of everyone within?",
+      "expected_chunk_ids": ["rtETLWJMgMU_0"],
+      "should_retrieve": true
+    },
+    {
+      "id": "sp_03",
+      "video_id": "rtETLWJMgMU",
+      "category": "specific_detail",
+      "question": "What does Spider-Man answer when asked if he is Peter Parker or Spider-Man?",
+      "expected_chunk_ids": ["rtETLWJMgMU_1"],
+      "should_retrieve": true
+    },
+    {
+      "id": "sp_04",
+      "video_id": "rtETLWJMgMU",
+      "category": "timestamp",
+      "question": "When does Frank talk about his sister dying in the room?",
+      "expected_chunk_ids": ["rtETLWJMgMU_0", "rtETLWJMgMU_1"],
+      "should_retrieve": true
+    },
+    {
+      "id": "sp_05",
+      "video_id": "rtETLWJMgMU",
+      "category": "followup_rewritten",
+      "question": "Why does Frank tell Spider-Man he has a plan when they are ready to split?",
+      "expected_chunk_ids": ["rtETLWJMgMU_2"],
+      "should_retrieve": true
+    },
+    {
+      "id": "sp_06",
+      "video_id": "rtETLWJMgMU",
+      "category": "followup_rewritten",
+      "question": "What did Frank say kept Spider-Man alive?",
+      "expected_chunk_ids": ["rtETLWJMgMU_1"],
+      "should_retrieve": true
+    },
+    {
+      "id": "sp_07",
+      "video_id": "rtETLWJMgMU",
+      "category": "partially_relevant",
+      "question": "What is the release date and box office budget of Spider-Man: Brand New Day?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "sp_08",
+      "video_id": "rtETLWJMgMU",
+      "category": "irrelevant",
+      "question": "How do you configure a PostgreSQL connection pool in Python?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "zv_10",
+      "video_id": "_ZvnD73m40o",
+      "category": "specific_detail",
+      "question": "When did GPT-1 emerge and which company created it?",
+      "expected_chunk_ids": ["_ZvnD73m40o_15"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_11",
+      "video_id": "_ZvnD73m40o",
+      "category": "clearly_relevant",
+      "question": "What best practices does the instructor recommend for writing a good prompt?",
+      "expected_chunk_ids": ["_ZvnD73m40o_24"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_12",
+      "video_id": "_ZvnD73m40o",
+      "category": "specific_detail",
+      "question": "Which country's presidential election is used as an example of writing clearer instructions?",
+      "expected_chunk_ids": ["_ZvnD73m40o_25"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_13",
+      "video_id": "_ZvnD73m40o",
+      "category": "specific_detail",
+      "question": "How did Eliza respond when someone said 'I feel sad'?",
+      "expected_chunk_ids": ["_ZvnD73m40o_13"],
+      "should_retrieve": true
+    },
+    {
+      "id": "sp_09",
+      "video_id": "rtETLWJMgMU",
+      "category": "specific_detail",
+      "question": "What does Frank warn Spider-Man about people and trusting them?",
+      "expected_chunk_ids": ["rtETLWJMgMU_0"],
+      "should_retrieve": true
+    },
+    {
+      "id": "zv_14",
+      "video_id": "_ZvnD73m40o",
+      "category": "partially_relevant",
+      "question": "What is the exact context window token limit of GPT-4 Turbo and Claude 3.5 Sonnet?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "zv_15",
+      "video_id": "_ZvnD73m40o",
+      "category": "partially_relevant",
+      "question": "How do you implement RLHF with PPO in PyTorch for aligning a language model?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "zv_16",
+      "video_id": "_ZvnD73m40o",
+      "category": "partially_relevant",
+      "question": "What temperature and top_p settings should I use in the OpenAI API for JSON mode?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "sp_10",
+      "video_id": "rtETLWJMgMU",
+      "category": "partially_relevant",
+      "question": "Who directed Spider-Man: Brand New Day and what was the filming location?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "sp_11",
+      "video_id": "rtETLWJMgMU",
+      "category": "partially_relevant",
+      "question": "What post-credits scene appears at the end of Spider-Man: Brand New Day?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "sp_12",
+      "video_id": "rtETLWJMgMU",
+      "category": "partially_relevant",
+      "question": "Which comic book issue inspired Jean's powers in this Spider-Man movie?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "zv_17",
+      "video_id": "_ZvnD73m40o",
+      "category": "irrelevant",
+      "question": "How do you replace a timing belt on a 2018 Honda Civic?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "zv_18",
+      "video_id": "_ZvnD73m40o",
+      "category": "irrelevant",
+      "question": "What are the rules of offside in FIFA soccer?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "zv_19",
+      "video_id": "_ZvnD73m40o",
+      "category": "irrelevant",
+      "question": "How do I prune tomato plants in a backyard garden?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "zv_20",
+      "video_id": "_ZvnD73m40o",
+      "category": "irrelevant",
+      "question": "What is the capital city of Australia?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "sp_13",
+      "video_id": "rtETLWJMgMU",
+      "category": "irrelevant",
+      "question": "How do you calculate compound interest in Excel?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "sp_14",
+      "video_id": "rtETLWJMgMU",
+      "category": "irrelevant",
+      "question": "What temperature should you bake salmon at?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "sp_15",
+      "video_id": "rtETLWJMgMU",
+      "category": "irrelevant",
+      "question": "How do I set up a virtual environment with conda?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    },
+    {
+      "id": "sp_16",
+      "video_id": "rtETLWJMgMU",
+      "category": "irrelevant",
+      "question": "What is the boiling point of liquid nitrogen?",
+      "expected_chunk_ids": [],
+      "should_retrieve": false
+    }
+  ]
+}

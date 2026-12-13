@@ -1,0 +1,25 @@
+[project]
+name = "02-youtubegpt-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain>=1.5.2",
+    "langchain-chroma>=1.2.0",
+    "langchain-core>=1.9.2",
+    "langchain-openai>=1.8.8",
+    "langchain-text-splitters>=1.2.0",
+    "openai>=3.66.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+    "youtube-transcript-api>=1.2.6",
+    "yt-dlp>=2026.12.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
